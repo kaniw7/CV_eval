@@ -1,0 +1,160 @@
+═══════════════════════════════════════════════════════════════════
+         ⚡ STANDALONE VERSION - DEPLOY IN 2 MINUTES ⚡
+═══════════════════════════════════════════════════════════════════
+
+
+🎯 ZERO CONFIGURATION REQUIRED!
+───────────────────────────────────────────────────────────────────
+
+This version requires ABSOLUTELY NO SETUP:
+
+  ❌ No API keys
+  ❌ No environment variables
+  ❌ No configuration
+  ❌ No hassle
+
+  ✅ Just import and deploy!
+
+
+🚀 DEPLOYMENT STEPS (DO THIS NOW)
+═══════════════════════════════════════════════════════════════════
+
+  STEP 1
+  ──────────────────────────────────────────────────────────────
+  Open: https://vercel.com/new
+
+
+  STEP 2
+  ──────────────────────────────────────────────────────────────
+  Sign up (FREE with GitHub)
+  OR sign in if you have account
+
+
+  STEP 3
+  ──────────────────────────────────────────────────────────────
+  Click "Import Project"
+
+
+  STEP 4
+  ──────────────────────────────────────────────────────────────
+  Select this folder: ats-resume-optimizer
+
+
+  STEP 5 ⚠️ IMPORTANT
+  ──────────────────────────────────────────────────────────────
+  When you see the import screen:
+
+  Framework: Next.js ✓ (auto-detected)
+  Environment Variables: LEAVE EMPTY ✓✓✓
+  
+  👉 DO NOT ADD ANY ENVIRONMENT VARIABLES!
+  👉 Remove any variables if they appear!
+  👉 Keep that section completely EMPTY!
+
+
+  STEP 6
+  ──────────────────────────────────────────────────────────────
+  Scroll down and click "Deploy"
+
+
+  STEP 7
+  ──────────────────────────────────────────────────────────────
+  Wait 2-3 minutes
+
+
+  STEP 8
+  ──────────────────────────────────────────────────────────────
+  🎉 DONE! Your app is live!
+  
+  Copy your URL: https://your-app.vercel.app
+
+
+═══════════════════════════════════════════════════════════════════
+
+
+✅ WHAT YOU GET
+───────────────────────────────────────────────────────────────────
+
+  ✓ Full resume analyzer
+  ✓ ATS compatibility scoring
+  ✓ Smart suggestions (heuristic-based)
+  ✓ 3 optimized PDF versions
+  ✓ Batch ZIP download
+  ✓ Works INSTANTLY (< 5 second analysis)
+  ✓ FREE forever (no API costs)
+  ✓ No rate limits
+
+
+🆘 TROUBLESHOOTING
+═══════════════════════════════════════════════════════════════════
+
+Error during import?
+  → Make sure Environment Variables section is EMPTY
+  → Remove any variables that appear
+  → Click Deploy
+
+
+Still getting error?
+  → Read: DEPLOY_STANDALONE.md (detailed guide)
+  → OR use CLI: ./deploy.sh
+
+
+Build failed?
+  → Check you selected the ats-resume-optimizer folder
+  → Verify package.json is in root
+  → Try again (sometimes network issues)
+
+
+═══════════════════════════════════════════════════════════════════
+
+
+📚 DOCUMENTATION
+───────────────────────────────────────────────────────────────────
+
+  DEPLOY_STANDALONE.md  → Full deployment guide
+  README.md             → Technical details
+  ZERO_CONFIG_DEPLOY.txt → This file (detailed version)
+
+
+═══════════════════════════════════════════════════════════════════
+
+
+💡 KEY DIFFERENCE: STANDALONE vs AI VERSION
+───────────────────────────────────────────────────────────────────
+
+  STANDALONE (This Version)
+  • No API keys needed ✓
+  • Deploy in 2 minutes ✓
+  • FREE forever ✓
+  • Analysis: < 5 seconds ✓
+  • Zero configuration ✓
+
+  AI Version (Separate Package)
+  • Requires API key ✗
+  • Requires setup ✗
+  • Monthly costs ✗
+  • Analysis: 15-25 seconds ✗
+  • More nuanced ✓
+
+
+For most users: STANDALONE is perfect!
+
+
+═══════════════════════════════════════════════════════════════════
+
+
+⚡ READY? LET'S GO!
+───────────────────────────────────────────────────────────────────
+
+  1. Go to https://vercel.com/new
+  2. Import this folder
+  3. DON'T add environment variables
+  4. Click Deploy
+  5. Done!
+
+  Your app will be live in 2 minutes! 🚀
+
+
+═══════════════════════════════════════════════════════════════════
+           Version 2.0 (Standalone) | No AI | Zero Config
+═══════════════════════════════════════════════════════════════════
